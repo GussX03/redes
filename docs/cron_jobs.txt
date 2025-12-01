@@ -1,0 +1,7 @@
+# Entradas recomendadas para crontab (root)
+
+# Respaldo diario a las 03:00 AM
+0 3 * * * /usr/local/bin/backup.sh
+
+# Auditoría del sistema cada 6 horas
+0 */6 * * * /usr/local/bin/auditoria.sh

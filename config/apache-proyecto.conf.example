@@ -1,0 +1,5 @@
+<VirtualHost *:80>
+    DocumentRoot /var/www/proyecto
+    ErrorLog ${APACHE_LOG_DIR}/proyecto-error.log
+    CustomLog ${APACHE_LOG_DIR}/proyecto-access.log combined
+</VirtualHost>

@@ -1,0 +1,18 @@
+# Fragmento de smb.conf para el proyecto de redes
+[publico]
+   path = /srv/proyecto/publico
+   browseable = yes
+   read only = no
+   guest ok = yes
+
+[privado]
+   path = /srv/proyecto/privado
+   valid users = @proyecto
+   read only = no
+   create mask = 0660
+   directory mask = 2770
+
+[docs]
+   path = /srv/proyecto/docs
+   valid users = juan,sysadmin
+   read only = no
